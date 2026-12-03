@@ -1,0 +1,72 @@
+{
+  "project": "DAILY BREW",
+  "session_date": "2026-12-03",
+  "workspace": "d:\\daily-brew",
+  "llm_configuration": {
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "pricing_usd_per_m": {
+      "input": 0.17,
+      "output": 0.36,
+      "pricing_date": "2026-12"
+    },
+    "usd_to_inr": 86.0
+  },
+  "events": [
+    {
+      "step": 1,
+      "phase": "project-scaffold-and-data",
+      "summary": "Created JSON product catalog (classic-cold-brew.json at ₹540/₹600 MRP, hazelnut-cold-brew.json at ₹590/₹660 MRP), date-validated offers.json (BREW15), 18 KB entries (kb-001 through kb-018 preserving all 5 original entries), and 4 editorial coffee photographs."
+    },
+    {
+      "step": 2,
+      "phase": "backend-and-ai-implementation",
+      "summary": "Preserved original baseline.py behavior wired to backend/llm_provider.py, and built optimized Brew Buddy pipeline across backend/retrieval.py (BM25 + Hinglish expansion), backend/cache.py (SQLite cache with kb_hash invalidation), backend/assistant.py (order shortcut, fallback, safety), backend/database.py, backend/analytics.py, and backend/evaluation.py."
+    },
+    {
+      "step": 3,
+      "phase": "frontend-implementation",
+      "summary": "Built 5 responsive editorial-commerce pages (index.html, products.html, product.html reusable template, brew-buddy.html, analytics.html) served by FastAPI."
+    },
+    {
+      "step": 4,
+      "phase": "automated-testing",
+      "command": "python -m pytest -v",
+      "result": "23 passed across test_api.py, test_assistant.py, test_cache.py, test_offers.py, test_products.py, and test_retrieval.py (using mocked call_llm stubs for LLM-dependent cases)."
+    },
+    {
+      "step": 5,
+      "phase": "groq-model-and-rate-limit-tuning",
+      "summary": "Switched default Groq model from deprecated llama-3.1-8b-instant to openai/gpt-oss-20b, added retry-after header parsing in backend/llm_provider.py, added Groq 8,000 TPM pacing in backend/evaluation.py, and tightened reply language/conciseness in backend/assistant.py."
+    },
+    {
+      "step": 6,
+      "phase": "15-question-evaluation",
+      "command": "python -m backend.evaluation",
+      "observed_metrics": {
+        "status": "completed",
+        "baseline": {
+          "llm_calls": 15,
+          "average_input_tokens": 2350.3,
+          "average_output_tokens": 179.7,
+          "estimated_cost_per_1000_inr": 39.92,
+          "average_latency_s": 0.799,
+          "errors": 0
+        },
+        "improved": {
+          "llm_calls": 13,
+          "average_input_tokens": 422.8,
+          "average_output_tokens": 136.9,
+          "estimated_cost_per_1000_inr": 9.03,
+          "average_latency_s": 0.653,
+          "errors": 0
+        }
+      }
+    },
+    {
+      "step": 7,
+      "phase": "mobile-responsive-fix",
+      "summary": "Fixed horizontal overflow on /analytics at 375px mobile width by adding min-width: 0 and max-width: 100% constraints on main, .kpi-card, .dashboard-panel, and .charts-grid in frontend/static/css/styles.css."
+    }
+  ]
+}

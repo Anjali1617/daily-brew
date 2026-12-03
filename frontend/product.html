@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details — DAILY BREW</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+  <aside id="promoStrip" class="promo-strip" hidden aria-label="Promotional Offer">
+    <div class="promo-strip__inner">
+      <span class="promo-strip__badge" data-offer-title>OFFER</span>
+      <span class="promo-strip__text" data-offer-desc></span>
+      <button type="button" class="promo-strip__code-btn" data-offer-code title="Copy coupon code"></button>
+    </div>
+  </aside>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="/" class="brand-wordmark">
+        <span>DAILY BREW</span>
+        <span class="brand-wordmark__sub">Chikmagalur &middot; Est. 2024</span>
+      </a>
+      <button id="navToggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+      <nav id="navLinks" class="nav-links" aria-label="Primary Navigation">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/products" class="nav-link is-active">Products</a>
+        <a href="/analytics" class="nav-link">Analytics</a>
+        <a href="/brew-buddy" class="nav-cta">
+          <span class="nav-cta__dot" aria-hidden="true"></span>
+          <span>Brew Buddy AI</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="productSwitcher" class="product-switcher" aria-label="Switch Product Edition"></div>
+
+    <div id="productTemplateRoot" aria-live="polite">
+      <p style="padding-block:3rem; color:var(--ink-muted);">Loading product details...</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>&copy; 2026 DAILY BREW COFFEE ROASTERS</span>
+        <span><a href="/products">&larr; Back to All Products</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/static/js/app.js"></script>
+  <script src="/static/js/product.js"></script>
+</body>
+</html>

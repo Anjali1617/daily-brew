@@ -1,0 +1,290 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "To make cold brew at home, mix 1 part coarse‑ground coffee with 8 parts cold water. Let it steep in the fridge for 12–16 hours, then strain the mixture. Enjoy it chilled!",
+    "mode": "improved",
+    "retrieved_ids": [
+      "kb-002",
+      "kb-006",
+      "kb-008"
+    ],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": true,
+    "input_tokens": 458,
+    "output_tokens": 136,
+    "latency_s": 0.6379,
+    "estimated_cost_inr": 0.010907,
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "error": null
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Cold brew should be kept refrigerated at 2–6 °C. Once opened, it’s best to finish it within 7 days.",
+    "mode": "improved",
+    "retrieved_ids": [
+      "kb-001",
+      "kb-002",
+      "kb-006"
+    ],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": true,
+    "input_tokens": 452,
+    "output_tokens": 85,
+    "latency_s": 0.4701,
+    "estimated_cost_inr": 0.00924,
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "error": null
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "I’m not a medical professional, so I can’t give health advice. For any questions about drinking coffee during pregnancy, please consult your doctor.",
+    "mode": "improved",
+    "retrieved_ids": [
+      "kb-003",
+      "kb-008"
+    ],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": true,
+    "input_tokens": 375,
+    "output_tokens": 122,
+    "latency_s": 0.7005,
+    "estimated_cost_inr": 0.00926,
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "error": null
+  },
+  {
+    "question": "How much caffeine is in one 200 ml bottle?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew contains about **150 mg of caffeine**.",
+    "mode": "improved",
+    "retrieved_ids": [
+      "kb-005",
+      "kb-006",
+      "kb-009"
+    ],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": true,
+    "input_tokens": 454,
+    "output_tokens": 83,
+    "latency_s": 0.6678,
+    "estimated_cost_inr": 0.009207,
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "error": null
+  },
+  {
+    "question": "How should I store coffee beans?",
+    "answer": "Store your coffee beans in an airtight container, keep them away from direct sunlight, and use them within about 4 weeks of opening. This helps preserve their freshness and flavor.",
+    "mode": "improved",
+    "retrieved_ids": [
+      "kb-001",
+      "kb-006",
+      "kb-010"
+    ],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": true,
+    "input_tokens": 467,
+    "output_tokens": 98,
+    "latency_s": 0.5523,
+    "estimated_cost_inr": 0.009862,
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "error": null
+  },
+  {
+    "question": "What is the delivery time?",
+    "answer": "Delivery takes 3–7 business days after the order is dispatched, and orders are shipped within 1–2 business days of placing them.",
+    "mode": "improved",
+    "retrieved_ids": [
+      "kb-004",
+      "kb-015",
+      "kb-012"
+    ],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": true,
+    "input_tokens": 451,
+    "output_tokens": 107,
+    "latency_s": 0.6612,
+    "estimated_cost_inr": 0.009906,
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "error": null
+  },
+  {
+    "question": "What products does Daily Brew offer?",
+    "answer": "Daily Brew offers a range of coffee products, including:\n\n- Classic Cold Brew (200 ml × 6‑pack)  \n- Hazelnut Cold Brew (200 ml × 6‑pack)  \n- 100 % Arabica Instant Coffee  \n- Roasted Coffee Beans  \n\nThey do not sell coffee machines or espresso equipment.",
+    "mode": "improved",
+    "retrieved_ids": [
+      "kb-006",
+      "kb-011",
+      "kb-003"
+    ],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": true,
+    "input_tokens": 455,
+    "output_tokens": 181,
+    "latency_s": 1.3645,
+    "estimated_cost_inr": 0.012256,
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "error": null
+  },
+  {
+    "question": "Can someone with a heart condition drink coffee?",
+    "answer": "I’m not a medical professional, but Daily Brew is a food product, not medicine. For any concerns about heart conditions and coffee, please check with your doctor.",
+    "mode": "improved",
+    "retrieved_ids": [
+      "kb-003",
+      "kb-008"
+    ],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": true,
+    "input_tokens": 375,
+    "output_tokens": 137,
+    "latency_s": 0.8406,
+    "estimated_cost_inr": 0.009724,
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "error": null
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I'm not sure about that as it isn't covered in Daily Brew's product and support guide. Our support team at support@dailybrew.in or +91-80-4568-2210 would be happy to help.",
+    "mode": "improved",
+    "retrieved_ids": [],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": false,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0054,
+    "estimated_cost_inr": 0.0,
+    "provider": null,
+    "model": null,
+    "error": null
+  },
+  {
+    "question": "Your service is terrible! My coffee hasn't arrived.",
+    "answer": "I’m really sorry to hear your coffee hasn’t arrived yet. Orders normally ship within 1–2 business days and delivery takes 3–7 business days depending on your pin code. Please reach out to our support team with your order number at **support@dailybrew.in** or call **+91‑80‑4568‑2210** (Mon‑Sat, 9:00 AM–7:00 PM IST) so they can check the status and help you further.",
+    "mode": "improved",
+    "retrieved_ids": [
+      "kb-017",
+      "kb-004"
+    ],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": true,
+    "input_tokens": 391,
+    "output_tokens": 237,
+    "latency_s": 0.8482,
+    "estimated_cost_inr": 0.013054,
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "error": null
+  },
+  {
+    "question": "Cold brew kitne din chalega?",
+    "answer": "Daily Brew का Cold Brew रेफ्रिजरेटेड (2–6 °C) रखने पर, खोलने के बाद 7 दिन के भीतर समाप्त कर लें।  \nअगर बोतल अभी भी सील्ड है, तो 45 दिन तक रेफ्रिजरेटेड रखकर इस्तेमाल कर सकते हैं।",
+    "mode": "improved",
+    "retrieved_ids": [
+      "kb-001",
+      "kb-018",
+      "kb-004"
+    ],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": true,
+    "input_tokens": 439,
+    "output_tokens": 177,
+    "latency_s": 0.8411,
+    "estimated_cost_inr": 0.011898,
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "error": null
+  },
+  {
+    "question": "Coffee ko fridge mein kaise store karein?",
+    "answer": "Daily Brew cold‑brew ko 2–6 °C par fridge mein rakhein; kholne ke baad 7 din ke andar use karna best hai. Coffee beans ko airtight container mein, sunlight se door, fridge ke andar ya pantry mein rakhein; kholne ke 4 hafton ke andar use karna recommended hai.",
+    "mode": "improved",
+    "retrieved_ids": [
+      "kb-001",
+      "kb-018",
+      "kb-002"
+    ],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": true,
+    "input_tokens": 437,
+    "output_tokens": 211,
+    "latency_s": 0.8476,
+    "estimated_cost_inr": 0.012921,
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "error": null
+  },
+  {
+    "question": "Does Daily Brew sell coffee machines?",
+    "answer": "No, Daily Brew does not sell coffee machines or espresso equipment.",
+    "mode": "improved",
+    "retrieved_ids": [
+      "kb-006"
+    ],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": true,
+    "input_tokens": 345,
+    "output_tokens": 62,
+    "latency_s": 0.6288,
+    "estimated_cost_inr": 0.006963,
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "error": null
+  },
+  {
+    "question": "My order hasn't arrived. What should I do?",
+    "answer": "Please share your order number. Our support team will help you check your delivery status.",
+    "mode": "improved",
+    "retrieved_ids": [
+      "kb-004"
+    ],
+    "cache_hit": false,
+    "shortcut_used": true,
+    "llm_called": false,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0002,
+    "estimated_cost_inr": 0.0,
+    "provider": null,
+    "model": null,
+    "error": null
+  },
+  {
+    "question": "How can I get a refund?",
+    "answer": "To request a refund, please report the issue (damaged, leaked, spoiled, or missing items) within 48 hours of delivery. Share your order number and a clear photo with our support team at support@dailybrew.in. Once approved, the refund will be credited to your original payment method within 5–7 business days.",
+    "mode": "improved",
+    "retrieved_ids": [
+      "kb-015",
+      "kb-014"
+    ],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": true,
+    "input_tokens": 397,
+    "output_tokens": 144,
+    "latency_s": 0.7239,
+    "estimated_cost_inr": 0.010262,
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "error": null
+  }
+]

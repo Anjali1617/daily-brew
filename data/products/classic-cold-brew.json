@@ -1,0 +1,84 @@
+{
+  "id": "classic-cold-brew",
+  "slug": "classic-cold-brew",
+  "name": "Daily Brew Classic Cold Brew",
+  "subtitle": "Small-batch 16-hour cold extraction, 200 ml × 6 pack",
+  "pack_size": "200 ml × 6 pack",
+  "price": 540,
+  "mrp": 600,
+  "currency": "INR",
+  "badge": "Bestseller",
+  "roast_profile": "Medium-Dark Single Origin Arabica",
+  "caffeine_mg": 150,
+  "description": "Steeped slowly in chilled filtered water for 16 hours using 100% Chikmagalur Arabica beans. Smooth, naturally sweet, and low-acid with dark chocolate and toasted almond notes—ready to pour straight from the bottle.",
+  "benefits": [
+    {
+      "title": "65% Lower Acidity",
+      "detail": "Cold-water steeping extracts rich coffee oils without harsh bitter acids, making it gentle on the stomach."
+    },
+    {
+      "title": "Clean 150 mg Caffeine",
+      "detail": "Delivers steady, focused energy per 200 ml bottle with zero added sugar or artificial preservatives."
+    },
+    {
+      "title": "Ready-to-Pour Convenience",
+      "detail": "Six grab-and-go 200 ml glass bottles stay fresh chilled for effortless mornings at home or the studio."
+    }
+  ],
+  "ingredients": [
+    "Filtered water",
+    "100% Specialty Arabica Coffee (Chikmagalur, Karnataka)"
+  ],
+  "nutrition_notes": "0 kcal, 0g added sugar, ~150 mg natural caffeine per 200 ml bottle.",
+  "how_to_serve": [
+    "Chill the bottle at 2–6°C before opening.",
+    "Shake gently to awaken the aromatic coffee oils.",
+    "Pour 200 ml over a tall glass filled with ice.",
+    "Enjoy black, or finish with 40 ml cold milk or oat milk."
+  ],
+  "faqs": [
+    {
+      "question": "How long does Classic Cold Brew stay fresh?",
+      "answer": "Keep bottles refrigerated at 2–6°C. Unopened bottles stay fresh until the best-before date on the cap; once opened, enjoy within 7 days."
+    },
+    {
+      "question": "Is there any added sugar or dairy in this pack?",
+      "answer": "No. Classic Cold Brew contains only filtered water and 100% specialty Arabica coffee—zero sugar, zero dairy, and zero preservatives."
+    },
+    {
+      "question": "How much caffeine is in one 200 ml bottle?",
+      "answer": "Each 200 ml bottle contains approximately 150 mg of natural caffeine, roughly equal to a double shot of espresso."
+    },
+    {
+      "question": "Can I dilute it with milk or tonic water?",
+      "answer": "Yes. It is brewed at ready-to-drink strength to enjoy straight over ice, and pairs cleanly with cold milk, oat milk, or a splash of tonic water."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Aarav M.",
+      "location": "Bengaluru",
+      "rating": 5,
+      "title": "Silky, zero bitterness",
+      "comment": "Finally a bottled cold brew that doesn't taste burnt or overly acidic. I drink it black over ice every morning before standup."
+    },
+    {
+      "author": "Meera K.",
+      "location": "Mumbai",
+      "rating": 5,
+      "title": "Studio staple",
+      "comment": "The 6-pack lasts me right through the workweek. Great chocolatey finish even without milk."
+    },
+    {
+      "author": "Rohan S.",
+      "location": "Pune",
+      "rating": 4,
+      "title": "Clean kick without the crash",
+      "comment": "150 mg hits the sweet spot for afternoon deep work. Glass bottles feel super premium too."
+    }
+  ],
+  "images": [
+    "/static/images/classic-cold-brew.png",
+    "/static/images/classic-cold-brew-pour.png"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "hazelnut-cold-brew",
+  "slug": "hazelnut-cold-brew",
+  "name": "Daily Brew Hazelnut Cold Brew",
+  "subtitle": "Roasted hazelnut essence cold-steeped with Arabica, 200 ml × 6 pack",
+  "pack_size": "200 ml × 6 pack",
+  "price": 590,
+  "mrp": 660,
+  "currency": "INR",
+  "badge": "Seasonal Reserve",
+  "roast_profile": "Medium Roast Arabica + Natural Roasted Hazelnut",
+  "caffeine_mg": 145,
+  "description": "Our signature 16-hour Chikmagalur Arabica cold brew infused with natural roasted Piedmont-style hazelnut extract. Velvety, aromatic, and subtly nutty with zero refined sugar.",
+  "benefits": [
+    {
+      "title": "Natural Nutty Aroma",
+      "detail": "Infused with real roasted hazelnut essence—no synthetic syrups or cloying aftertaste."
+    },
+    {
+      "title": "Unsweetened & Light",
+      "detail": "Under 10 kcal per bottle with no refined sugar, letting you customize sweetness or drink it pure."
+    },
+    {
+      "title": "Velvety Cold Extraction",
+      "detail": "Medium-roast beans steeped cold for 16 hours highlight caramel and toasted nut undertones."
+    }
+  ],
+  "ingredients": [
+    "Filtered water",
+    "100% Specialty Arabica Coffee (Chikmagalur, Karnataka)",
+    "Natural roasted hazelnut extract"
+  ],
+  "nutrition_notes": "8 kcal, 0g added sugar, ~145 mg natural caffeine per 200 ml bottle.",
+  "how_to_serve": [
+    "Refrigerate at 2–6°C for at least 3 hours prior to serving.",
+    "Invert gently twice before twisting off the cap.",
+    "Serve over large ice cubes in a chilled glass.",
+    "Pairs exceptionally well with chilled oat or almond milk."
+  ],
+  "faqs": [
+    {
+      "question": "Is Hazelnut Cold Brew sweetened?",
+      "answer": "No. It contains zero added sugar or artificial sweeteners—only the natural aromatic warmth of roasted hazelnut extract."
+    },
+    {
+      "question": "Does it contain tree nut allergens?",
+      "answer": "Yes, it is crafted with natural hazelnut extract. Customers with tree nut allergies should avoid this variant and choose Classic Cold Brew."
+    },
+    {
+      "question": "How should I store the 6-pack?",
+      "answer": "Store refrigerated between 2–6°C. Once opened, consume a bottle within 7 days for peak hazelnut aroma."
+    },
+    {
+      "question": "Can I warm it up or is it strictly for cold drinking?",
+      "answer": "It is formulated for chilled serving over ice, though you can gently warm a cup without boiling if you prefer a comforting hot hazelnut brew."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Ananya R.",
+      "location": "Hyderabad",
+      "rating": 5,
+      "title": "Cafe-grade hazelnut without the syrup",
+      "comment": "Most flavoured coffees taste artificial and overly sweet. This one smells like real toasted hazelnuts and tastes remarkably clean."
+    },
+    {
+      "author": "Vikram D.",
+      "location": "Delhi",
+      "rating": 5,
+      "title": "Incredible with oat milk",
+      "comment": "A splash of oat milk over ice turns this into a five-minute luxury drink. Ordering my third 6-pack."
+    },
+    {
+      "author": "Neha P.",
+      "location": "Chennai",
+      "rating": 4,
+      "title": "Smooth afternoon pick-me-up",
+      "comment": "Gentle on the stomach and lovely aroma. Wish there were a 12-pack option too!"
+    }
+  ],
+  "images": [
+    "/static/images/hazelnut-cold-brew.png",
+    "/static/images/classic-cold-brew-pour.png"
+  ]
+}

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brew Buddy AI — DAILY BREW</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+  <aside id="promoStrip" class="promo-strip" hidden aria-label="Promotional Offer">
+    <div class="promo-strip__inner">
+      <span class="promo-strip__badge" data-offer-title>OFFER</span>
+      <span class="promo-strip__text" data-offer-desc></span>
+      <button type="button" class="promo-strip__code-btn" data-offer-code title="Copy coupon code"></button>
+    </div>
+  </aside>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="/" class="brand-wordmark">
+        <span>DAILY BREW</span>
+        <span class="brand-wordmark__sub">Chikmagalur &middot; Est. 2024</span>
+      </a>
+      <button id="navToggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+      <nav id="navLinks" class="nav-links" aria-label="Primary Navigation">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/products" class="nav-link">Products</a>
+        <a href="/analytics" class="nav-link">Analytics</a>
+        <a href="/brew-buddy" class="nav-cta is-active">
+          <span class="nav-cta__dot" aria-hidden="true"></span>
+          <span>Brew Buddy AI</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div style="padding-top:2rem;">
+      <span class="eyebrow"><span class="eyebrow__num">01</span> AI Coffee &amp; Support Concierge</span>
+      <h1 class="section-heading">Brew Buddy Support Console</h1>
+    </div>
+
+    <div class="console-layout">
+      <aside class="console-sidebar" aria-label="Suggested Questions">
+        <span class="eyebrow"><span class="eyebrow__num">PROMPTS</span> Try Asking</span>
+        <div class="prompt-chip-list">
+          <button type="button" class="prompt-chip" data-prompt="How do I make cold brew at home?">How do I make cold brew at home?</button>
+          <button type="button" class="prompt-chip" data-prompt="How much caffeine is in one 200 ml bottle?">How much caffeine is in one 200 ml bottle?</button>
+          <button type="button" class="prompt-chip" data-prompt="Cold brew kitne din chalega?">Cold brew kitne din chalega?</button>
+          <button type="button" class="prompt-chip" data-prompt="Where is my order?">Where is my order?</button>
+          <button type="button" class="prompt-chip" data-prompt="Is it okay to drink coffee during pregnancy?">Is it okay to drink coffee during pregnancy?</button>
+          <button type="button" class="prompt-chip" data-prompt="How can I get a refund?">How can I get a refund?</button>
+        </div>
+        <p style="margin:1.15rem 0 0; font-size:0.8rem; color:var(--ink-muted);">
+          Brew Buddy answers using Daily Brew&rsquo;s verified knowledge base and routes order-status checks directly to support without extra AI calls.
+        </p>
+      </aside>
+
+      <section class="chat-console" aria-label="Brew Buddy Chat Interface">
+        <div class="chat-console__header">
+          <div>
+            <strong style="font-family:var(--font-serif); font-size:1.2rem; font-weight:500;">Brew Buddy</strong>
+            <span style="display:block; font-family:var(--font-mono); font-size:0.7rem; opacity:0.8;">KB-GROUNDED &middot; ENGLISH &amp; HINGLISH</span>
+          </div>
+          <div class="chat-console__controls">
+            <label for="chatModeSelect" class="sr-only">Assistant Mode</label>
+            <select id="chatModeSelect" class="mode-select" title="Switch between Optimized Improved mode and Baseline comparison mode">
+              <option value="improved" selected>Mode: Improved (Default)</option>
+              <option value="baseline">Mode: Baseline (Comparison)</option>
+            </select>
+            <button id="clearChatBtn" type="button" class="btn btn--sm btn--outline" style="color:var(--ink-ivory); border-color:rgba(247,243,236,0.35);">Clear Conversation</button>
+          </div>
+        </div>
+
+        <div id="chatMessages" class="chat-messages" aria-live="polite"></div>
+
+        <div id="chatTyping" class="chat-typing" hidden>
+          <span>Brew Buddy is checking the handbook&hellip;</span>
+        </div>
+
+        <form id="chatForm" class="chat-form" novalidate>
+          <div class="chat-form__row">
+            <label for="chatInput" class="sr-only">Ask Brew Buddy a question</label>
+            <input
+              id="chatInput"
+              class="chat-input"
+              type="text"
+              maxlength="500"
+              placeholder="Ask about cold brew, storage, caffeine, offers, or your order..."
+              autocomplete="off"
+              required
+            />
+            <button id="sendBtn" type="submit" class="btn btn--primary">Send</button>
+          </div>
+          <div class="chat-form__footer">
+            <span id="chatFormHint">Ready &middot; Improved mode uses retrieval, SQLite cache &amp; order shortcuts</span>
+            <span id="charCount">0 / 500</span>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>&copy; 2026 DAILY BREW COFFEE ROASTERS</span>
+        <span><a href="/analytics">View Live AI Analytics &rarr;</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/static/js/app.js"></script>
+  <script src="/static/js/brew_buddy.js"></script>
+</body>
+</html>

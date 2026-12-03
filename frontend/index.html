@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DAILY BREW — Small-Batch Cold Brew &amp; AI Coffee Concierge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+  <aside id="promoStrip" class="promo-strip" hidden aria-label="Promotional Offer">
+    <div class="promo-strip__inner">
+      <span class="promo-strip__badge" data-offer-title>OFFER</span>
+      <span class="promo-strip__text" data-offer-desc></span>
+      <button type="button" class="promo-strip__code-btn" data-offer-code title="Copy coupon code"></button>
+    </div>
+  </aside>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="/" class="brand-wordmark">
+        <span>DAILY BREW</span>
+        <span class="brand-wordmark__sub">Chikmagalur &middot; Est. 2024</span>
+      </a>
+      <button id="navToggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+      <nav id="navLinks" class="nav-links" aria-label="Primary Navigation">
+        <a href="/" class="nav-link is-active">Home</a>
+        <a href="/products" class="nav-link">Products</a>
+        <a href="/analytics" class="nav-link">Analytics</a>
+        <a href="/brew-buddy" class="nav-cta">
+          <span class="nav-cta__dot" aria-hidden="true"></span>
+          <span>Brew Buddy AI</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <span class="eyebrow"><span class="eyebrow__num">01</span> Chikmagalur Single-Origin Cold Brew</span>
+          <h1 class="display-title hero__title">Cold extraction, <em>unhurried</em> for clarity.</h1>
+          <p class="hero__lead">
+            Sixteen-hour chilled steeping coaxes velvet cocoa and toasted nut notes out of 100% specialty Arabica—bottled in 200 ml glass packs with zero added sugar and 65% lower acidity.
+          </p>
+          <div class="hero__actions">
+            <a href="/products" class="btn btn--primary">Shop Now</a>
+            <a href="/brew-buddy" class="btn btn--outline">Ask Brew Buddy</a>
+          </div>
+
+          <div class="hero__meta-strip">
+            <div>
+              <span class="hero__meta-label">Steep Time</span>
+              <span class="hero__meta-val">16 Hours</span>
+            </div>
+            <div>
+              <span class="hero__meta-label">Caffeine / Bottle</span>
+              <span class="hero__meta-val">~150 mg</span>
+            </div>
+            <div>
+              <span class="hero__meta-label">Added Sugar</span>
+              <span class="hero__meta-val">0 Grams</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero__media" style="margin:0;">
+          <img class="hero__img" src="/static/images/hero-cold-brew.png" alt="Daily Brew Classic Cold Brew 200 ml glass bottle beside a chilled glass over ice" />
+          <figcaption class="hero__caption">
+            <span>Batch No. 042 &middot; Ready to Pour</span>
+            <span>Serve at 2–6&deg;C</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="featuredHeading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow"><span class="eyebrow__num">02</span> Featured Editions</span>
+            <h2 id="featuredHeading" class="section-heading">Bottled for the morning table.</h2>
+          </div>
+          <a href="/products" class="text-action">Explore All Products &rarr;</a>
+        </div>
+
+        <div id="featuredProductsGrid" class="products-grid" aria-live="polite">
+          <p style="color:var(--ink-muted);">Loading featured cold brew editions...</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--sage" aria-labelledby="benefitsHeading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow"><span class="eyebrow__num">03</span> Craft &amp; Benefits</span>
+            <h2 id="benefitsHeading" class="section-heading">Why cold-steeped coffee drinks cleaner.</h2>
+          </div>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="benefit-item">
+            <span class="benefit-item__num">01 / GENTLE ON PALATE</span>
+            <h3 class="benefit-item__title">65% Lower Acidity</h3>
+            <p class="benefit-item__text">Cold-filtered extraction avoids high-temperature bitterness, leaving naturally sweet chocolate and nutty tones intact.</p>
+          </article>
+          <article class="benefit-item">
+            <span class="benefit-item__num">02 / CLEAN ENERGY</span>
+            <h3 class="benefit-item__title">150 mg Natural Caffeine</h3>
+            <p class="benefit-item__text">Every 200 ml glass bottle delivers steady, focused energy with zero refined sugar, syrups, or preservatives.</p>
+          </article>
+          <article class="benefit-item">
+            <span class="benefit-item__num">03 / CHILLED FRESHNESS</span>
+            <h3 class="benefit-item__title">Ready in Ten Seconds</h3>
+            <p class="benefit-item__text">Keep chilled at 2–6&deg;C, pour over crystal ice, and enjoy straight black or layered with cold oat milk.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="testimonialsHeading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow"><span class="eyebrow__num">04</span> Customer Notes</span>
+            <h2 id="testimonialsHeading" class="section-heading">Morning rituals across India.</h2>
+          </div>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="quote-card" style="margin:0;">
+            <p class="quote-card__text">&ldquo;Finally a bottled cold brew that doesn&rsquo;t taste burnt or overly acidic. I drink it black over ice every morning.&rdquo;</p>
+            <footer class="quote-card__meta">Aarav M. &middot; Bengaluru &middot; Classic Cold Brew</footer>
+          </blockquote>
+          <blockquote class="quote-card" style="margin:0;">
+            <p class="quote-card__text">&ldquo;Most flavoured coffees taste artificial. Hazelnut Cold Brew smells like real toasted hazelnuts and stays remarkably clean.&rdquo;</p>
+            <footer class="quote-card__meta">Ananya R. &middot; Hyderabad &middot; Hazelnut Cold Brew</footer>
+          </blockquote>
+          <blockquote class="quote-card" style="margin:0;">
+            <p class="quote-card__text">&ldquo;The 6-pack lasts me right through the workweek. Great chocolatey finish even without milk or sugar.&rdquo;</p>
+            <footer class="quote-card__meta">Meera K. &middot; Mumbai &middot; Classic Cold Brew</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--forest" aria-labelledby="buddyHeading">
+      <div class="container buddy-intro-grid">
+        <div>
+          <span class="eyebrow"><span class="eyebrow__num">05</span> AI Coffee Concierge</span>
+          <h2 id="buddyHeading" class="section-heading">Meet Brew Buddy, grounded in our roastery handbook.</h2>
+          <p style="color:#d2ddd6; margin: 1.1rem 0 1.65rem; max-width: 50ch;">
+            Ask about cold brew ratios, storage temperatures, caffeine per bottle, shipping timelines, or refunds in English or Hinglish. Brew Buddy retrieves verified answers fast and protects your privacy.
+          </p>
+          <a href="/brew-buddy" class="btn btn--accent">Open Brew Buddy Console &rarr;</a>
+        </div>
+
+        <div class="buddy-preview-box" aria-hidden="true">
+          <div class="buddy-preview-box__line">
+            <strong style="font-family:var(--font-mono); font-size:0.72rem; display:block; color:#f4a27d;">CUSTOMER</strong>
+            Cold brew kitne din chalega after opening?
+          </div>
+          <div class="buddy-preview-box__line">
+            <strong style="font-family:var(--font-mono); font-size:0.72rem; display:block; color:#7ee0a8;">BREW BUDDY &middot; KB-001</strong>
+            Keep your Daily Brew Cold Brew refrigerated at 2–6&deg;C and finish it within 7 days of opening.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-wordmark" style="color:var(--ink-ivory);">DAILY BREW</div>
+          <p style="color:#b7c7be; max-width:38ch; font-size:0.9rem; margin-top:0.75rem;">
+            Specialty 16-hour cold brew crafted from Chikmagalur Arabica beans. Editorial flavor, clean energy, honest ingredients.
+          </p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/products">All Products</a></li>
+            <li><a href="/product?id=classic-cold-brew">Classic Cold Brew</a></li>
+            <li><a href="/product?id=hazelnut-cold-brew">Hazelnut Cold Brew</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Support &amp; AI</h3>
+          <ul class="footer-links">
+            <li><a href="/brew-buddy">Brew Buddy Assistant</a></li>
+            <li><a href="/analytics">AI Analytics Dashboard</a></li>
+            <li><span>support@dailybrew.in</span></li>
+            <li><span>Mon–Sat &middot; 9:00 AM–7:00 PM IST</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 DAILY BREW COFFEE ROASTERS</span>
+        <span>SERVED BY FASTAPI &middot; JSON-DRIVEN CATALOG</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/static/js/app.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", async () => {
+      const grid = document.getElementById("featuredProductsGrid");
+      if (!grid) return;
+      try {
+        const products = await window.DailyBrew.fetchProducts();
+        if (!products.length) {
+          grid.innerHTML = `<div class="empty-state">No products are currently listed.</div>`;
+          return;
+        }
+        grid.innerHTML = products.map(window.DailyBrew.renderProductCard).join("");
+      } catch {
+        grid.innerHTML = `<div class="empty-state">Unable to load products right now. Please refresh.</div>`;
+      }
+    });
+  </script>
+</body>
+</html>

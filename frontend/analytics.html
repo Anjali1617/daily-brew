@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Analytics &amp; Evaluation — DAILY BREW</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+  <aside id="promoStrip" class="promo-strip" hidden aria-label="Promotional Offer">
+    <div class="promo-strip__inner">
+      <span class="promo-strip__badge" data-offer-title>OFFER</span>
+      <span class="promo-strip__text" data-offer-desc></span>
+      <button type="button" class="promo-strip__code-btn" data-offer-code title="Copy coupon code"></button>
+    </div>
+  </aside>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="/" class="brand-wordmark">
+        <span>DAILY BREW</span>
+        <span class="brand-wordmark__sub">Chikmagalur &middot; Est. 2024</span>
+      </a>
+      <button id="navToggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+      <nav id="navLinks" class="nav-links" aria-label="Primary Navigation">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/products" class="nav-link">Products</a>
+        <a href="/analytics" class="nav-link is-active">Analytics</a>
+        <a href="/brew-buddy" class="nav-cta">
+          <span class="nav-cta__dot" aria-hidden="true"></span>
+          <span>Brew Buddy AI</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding-block:2.25rem 4rem;">
+    <div class="section-header-row">
+      <div>
+        <span class="eyebrow"><span class="eyebrow__num">01</span> Telemetry &amp; Cost Engineering</span>
+        <h1 class="section-heading">Brew Buddy AI Analytics</h1>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center;">
+        <span id="activeModelTag" class="meta-tag" style="font-family:var(--font-mono); font-size:0.76rem;">Loading provider...</span>
+        <button id="refreshAnalyticsBtn" type="button" class="btn btn--outline btn--sm">Refresh Data</button>
+      </div>
+    </div>
+
+    <div id="analyticsEmptyState" class="empty-state" hidden>
+      <h2 style="font-family:var(--font-serif); margin:0 0 0.5rem; color:var(--bg-forest);">No live chat queries logged yet</h2>
+      <p style="margin:0 0 1rem;">Ask a few questions in Brew Buddy to observe real cache hits, token counts, latency, and INR cost measurements.</p>
+      <a href="/brew-buddy" class="btn btn--primary btn--sm">Open Brew Buddy Console</a>
+    </div>
+
+    <section aria-label="Key Performance Metrics">
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-card__label">Total Questions</span>
+          <span id="kpiTotalQuestions" class="kpi-card__value">0</span>
+          <span class="kpi-card__sub">Logged in SQLite</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-card__label">LLM API Calls</span>
+          <span id="kpiLlmCalls" class="kpi-card__value">0</span>
+          <span class="kpi-card__sub">Actual provider calls</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-card__label">Cache Hits / Misses</span>
+          <span id="kpiCacheHitsMisses" class="kpi-card__value">0 / 0</span>
+          <span id="kpiCacheHitRate" class="kpi-card__sub">Hit rate: 0%</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-card__label">Order Shortcuts</span>
+          <span id="kpiOrderShortcuts" class="kpi-card__value">0</span>
+          <span class="kpi-card__sub">Zero-token responses</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-card__label">Avg Input Tokens</span>
+          <span id="kpiAvgInputTokens" class="kpi-card__value">&mdash;</span>
+          <span id="kpiTotalInputTokens" class="kpi-card__sub">Total: 0</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-card__label">Avg Output Tokens</span>
+          <span id="kpiAvgOutputTokens" class="kpi-card__value">&mdash;</span>
+          <span id="kpiTotalOutputTokens" class="kpi-card__sub">Total: 0</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-card__label">Average Latency</span>
+          <span id="kpiAvgLatency" class="kpi-card__value">&mdash;</span>
+          <span class="kpi-card__sub">Measured end-to-end</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-card__label">Estimated API Cost</span>
+          <span id="kpiEstCost" class="kpi-card__value">&#8377;0.00</span>
+          <span id="kpiPricingNote" class="kpi-card__sub">Real provider usage</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="charts-grid" aria-label="Analytics Charts">
+      <div class="dashboard-panel" style="margin-bottom:0;">
+        <span class="eyebrow"><span class="eyebrow__num">02</span> Query Resolution Breakdown</span>
+        <h2 style="font-family:var(--font-serif); font-size:1.35rem; margin:0.4rem 0 0;">How Questions Were Handled</h2>
+        <div id="routingChart" class="bar-chart"></div>
+      </div>
+
+      <div class="dashboard-panel" style="margin-bottom:0;">
+        <span class="eyebrow"><span class="eyebrow__num">03</span> Baseline vs Improved Token Load</span>
+        <h2 style="font-family:var(--font-serif); font-size:1.35rem; margin:0.4rem 0 0;">15-Question Benchmark Overview</h2>
+        <div id="evalChart" class="bar-chart"></div>
+      </div>
+    </section>
+
+    <section class="dashboard-panel" aria-labelledby="evalTableHeading">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:1rem; align-items:center;">
+        <div>
+          <span class="eyebrow"><span class="eyebrow__num">04</span> 15-Question Evaluation</span>
+          <h2 id="evalTableHeading" style="font-family:var(--font-serif); font-size:1.5rem; margin:0.35rem 0 0;">Baseline vs Improved Comparison</h2>
+        </div>
+        <span id="evalStatusBadge" class="meta-tag" style="font-family:var(--font-mono); font-size:0.75rem;">Checking status...</span>
+      </div>
+
+      <p id="evalStatusMessage" style="color:var(--ink-muted); font-size:0.9rem; margin:0.75rem 0 0;"></p>
+
+      <div class="table-scroll">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Version</th>
+              <th>Avg Input Tokens</th>
+              <th>Avg Output Tokens</th>
+              <th>Est. Cost / 1,000 Qs</th>
+              <th>Avg Latency</th>
+              <th>Good Answers / 15</th>
+            </tr>
+          </thead>
+          <tbody id="evalComparisonBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="dashboard-panel" aria-labelledby="recentLogsHeading">
+      <span class="eyebrow"><span class="eyebrow__num">05</span> Live SQLite Audit Trail</span>
+      <h2 id="recentLogsHeading" style="font-family:var(--font-serif); font-size:1.5rem; margin:0.35rem 0 0;">Recent Queries</h2>
+      <div class="table-scroll">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Mode</th>
+              <th>Question</th>
+              <th>Resolution</th>
+              <th>Tokens (In/Out)</th>
+              <th>Latency</th>
+              <th>Cost (INR)</th>
+            </tr>
+          </thead>
+          <tbody id="recentQueriesBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>&copy; 2026 DAILY BREW COFFEE ROASTERS</span>
+        <span>METRICS MEASURED FROM SQLITE &amp; ACTUAL PROVIDER USAGE</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/static/js/app.js"></script>
+  <script src="/static/js/analytics.js"></script>
+</body>
+</html>

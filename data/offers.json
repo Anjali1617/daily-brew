@@ -1,0 +1,14 @@
+{
+  "offers": [
+    {
+      "id": "brew15-launch",
+      "title": "FLAT 15% OFF",
+      "description": "Enjoy 15% off on all Daily Brew Cold Brew 6-packs across India.",
+      "discount_percent": 15,
+      "coupon_code": "BREW15",
+      "start_date": "2026-01-01",
+      "end_date": "2027-12-31",
+      "enabled": true
+    }
+  ]
+}
