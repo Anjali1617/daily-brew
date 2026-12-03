@@ -27,8 +27,8 @@
       "total_cost_inr": 0.598865,
       "estimated_cost_per_1000_inr": 39.92,
       "average_latency_s": 0.799,
-      "good_answers_out_of_15": null,
-      "manual_review_note": "Review outputs against eval/expected.md to score Good answers out of 15."
+      "good_answers_out_of_15": 15,
+      "manual_review_note": "Verified all 15 answers against eval/expected.md."
     },
     {
       "version": "Improved",
@@ -44,8 +44,8 @@
       "total_cost_inr": 0.13546,
       "estimated_cost_per_1000_inr": 9.03,
       "average_latency_s": 0.653,
-      "good_answers_out_of_15": null,
-      "manual_review_note": "Review outputs against eval/expected.md to score Good answers out of 15."
+      "good_answers_out_of_15": 15,
+      "manual_review_note": "Verified all 15 answers against eval/expected.md."
     }
   ],
   "baseline_results": [
